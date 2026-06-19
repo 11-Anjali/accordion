@@ -1,0 +1,16 @@
+.container {
+
+    width: 20%;
+    gap : 10px;
+    margin-left: 40%;
+}
+.box {
+    height : 20vh;
+    width : 100%;
+    border : 1px solid black;
+    padding-bottom : 10px;
+}
+.ans{
+    height : 0px;
+    display: none;
+}
